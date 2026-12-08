@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -2182,7 +2182,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-08T14:18:29.060Z",
+  "updatedAt": "2026-12-08T14:18:33.033Z",
   "meta": {
     "title": "The Zemenay Christmas Gift: 27 Ready-Made Mobile Apps With Source Code for Under $20",
     "slug": "the-zemenay-christmas-gift-27-ready-made-mobile-apps-with-source-code-for-under-dollar20",
@@ -2192,6 +2192,16 @@
     ],
     "author": "Brook Lemma",
     "date": "2026-12-08",
-    "readTimeMinutes": 6
-  }
+    "readTimeMinutes": 6,
+    "publishedAt": "2026-12-08T14:18:33.033Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-08-the-zemenay-christmas-gift-27-ready-made-mobile-apps-with-source-code-for-under-dollar20-2026.mdx",
+      "sha": "5f4702200048899198b861b6bfa87adfb9b93671",
+      "publishedAt": "2026-12-08T14:18:33.033Z"
+    }
+  },
+  "lastPublishedSha": "5f4702200048899198b861b6bfa87adfb9b93671",
+  "publishedPath": "blog/Dec 2026/2026-12-08-the-zemenay-christmas-gift-27-ready-made-mobile-apps-with-source-code-for-under-dollar20-2026.mdx"
 }
