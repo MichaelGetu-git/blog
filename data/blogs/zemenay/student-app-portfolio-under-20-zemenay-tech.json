@@ -1,0 +1,25 @@
+{
+  "repoId": "zemenay",
+  "status": "draft",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-10T11:55:59.309Z",
+  "meta": {
+    "title": "How Students Can Build a Standout App Portfolio for Under $20 Using Zemenay Tech Templates",
+    "slug": "student-app-portfolio-under-20-zemenay-tech",
+    "summary": "Computer science students and bootcamp grads: learn how to build a standout mobile app portfolio for under $20 using Zemenay Tech’s 27 finished React Native and Flutter templates.",
+    "tags": [
+      "coding-portfolio",
+      "students"
+    ],
+    "author": "Amir Abdulnasser",
+    "date": "2026-12-10",
+    "readTimeMinutes": 5
+  }
+}
