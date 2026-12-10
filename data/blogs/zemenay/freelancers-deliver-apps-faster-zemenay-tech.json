@@ -1,0 +1,1794 @@
+{
+  "repoId": "zemenay",
+  "status": "draft",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "For freelance mobile developers and lean creative agencies, time is literally your biggest constraint. A client comes to you with an app concept, a tight launch window, and a clear budget—and suddenly you are spending your first two weeks building login screens, profile pages, tab navigation, and basic layouts that look almost identical to the last project you shipped."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "This holiday season, "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " is helping freelancers, developers, students, and entrepreneurs move faster without heavy upfront costs by offering "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished mobile app builds in React Native and Flutter for under $20"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": ". Think of it as an early Christmas gift to your development workflow: real, structured app starting points priced for less than a quick holiday coffee run."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Why Starting from Zero Slows Down Freelance Delivery"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Clients rarely pay extra for watching you code boilerplate UI from scratch. What they care about is seeing a working interface quickly, testing core flows, and getting their product closer to launch without endless delays."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Using a finished "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " build as your baseline helps you streamline how you scope and ship projects:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Cut Early UI & Layout Setup Time:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Start with organized "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " or "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " screens and navigation structures rather than building every basic view from an empty file."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Keep Costs Low for Under $20:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Commercial app templates can cost $80 to $200+ per project. "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " keeps these "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished builds"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " under $20, making it easy to test different UI directions or pick up a build as a practical holiday treat for yourself or a fellow developer."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 Diverse Builds in One Place:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Browse "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " to find layouts across different app categories so you can choose a starting point closer to what your client envisions."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Room for Custom Client Logic:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Use the existing UI as a foundation while spending your billable hours on custom APIs, databases, third-party integrations, client branding, and edge cases."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "A Smart Freelance Workflow with Zemenay Tech Builds"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Buying a build doesn't replace good engineering—it accelerates the parts that shouldn't take weeks. Here is a practical way freelancers and small teams can integrate "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " builds into client work:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "1."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Scope Before You Promise Speed:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Review the client's requirements carefully and verify how closely a "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " build matches their screens and user flow—never over-promise features that require heavy custom engineering."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "2."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Stand Up a Quick Visual Prototype:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Customize branding, colors, and sample flows early so clients can react to something tangible instead of static wireframes alone."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "3."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Integrate Real Backend & Business Rules:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Connect the client's API, authentication flow, payment setup, or database and thoroughly test real-world edge cases."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "4."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Deliver Clean Documentation:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Walk clients through what was customized, how the "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " or "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " project is structured, and what future phases could look like."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "More Than Just Freelancers: Value Across Every Builder Role"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "While freelancers and small agencies gain immediate speed advantages, the "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished builds"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " are built to support a wide range of builders:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Freelancers & Agencies:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Speed up early prototyping, share clickable builds with clients sooner, and keep initial tooling costs under $20."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Entrepreneurs & Founders:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Test a startup concept or MVP faster without spending thousands before talking to early users."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Students & Aspiring Developers:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Study how multi-screen "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " and "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " apps are put together, experiment with modifications, and build strong portfolio projects."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Upgrade Your Holiday Build Pipeline with Zemenay Tech"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Whether you are wrapping up client deliverables before the holidays or lining up projects for the new year, starting with a solid foundation makes every sprint smoother."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Explore all "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished React Native and Flutter app builds for under $20"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " today at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "bold"
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " and see how "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " can help you ship faster."
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-10T12:07:55.067Z",
+  "meta": {
+    "title": "How Freelancers Can Deliver Client Apps 10x Faster with Zemenay Tech’s Under-$20 Builds",
+    "slug": "freelancers-deliver-apps-faster-zemenay-tech",
+    "summary": "Learn how freelancers and small agencies can deliver mobile apps faster using Zemenay Tech’s 27 finished React Native and Flutter app builds for under $20—an affordable holiday boost for your workflow.",
+    "tags": [
+      "freelancing",
+      "app development"
+    ],
+    "author": "Amir Abdulnasser",
+    "date": "2026-12-10",
+    "readTimeMinutes": 4
+  }
+}
