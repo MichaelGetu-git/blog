@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -457,8 +457,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T11:45:37.166Z",
-  "publications": {},
+  "updatedAt": "2026-12-10T11:45:41.052Z",
   "meta": {
     "title": "The Best Christmas Gift for Developers: 27 Production-Ready App Templates Under $20 at Zemenay Tech",
     "slug": "best-christmas-gift-developers-app-templates-under-20-dollars",
@@ -468,6 +467,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 4
-  }
+    "readTimeMinutes": 4,
+    "publishedAt": "2026-12-10T11:45:41.052Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-10-best-christmas-gift-developers-app-templates-under-20-dollars-2026.mdx",
+      "sha": "331d9fff27d59a6aa34b52d0076ce8bb3471720a",
+      "publishedAt": "2026-12-10T11:45:41.052Z"
+    }
+  },
+  "lastPublishedSha": "331d9fff27d59a6aa34b52d0076ce8bb3471720a",
+  "publishedPath": "blog/Dec 2026/2026-12-10-best-christmas-gift-developers-app-templates-under-20-dollars-2026.mdx"
 }
