@@ -5,11 +5,811 @@
     "type": "doc",
     "content": [
       {
-        "type": "paragraph"
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Landing your first software engineering internship or junior developer role is tougher than ever. When every resume lists the exact same tutorial projects—a basic weather app, a calculator, or a standard to-do list—recruiters and hiring managers stop paying attention. To stand out, you need "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "real-world, full-featured mobile applications"
+          },
+          {
+            "type": "text",
+            "text": " that look and function like products already live on the App Store and Google Play."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "The problem? Most students don't have hundreds of dollars to spend on commercial starter kits or dozens of free hours during exam season to design complex UI systems from scratch. That is why "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "text": " is offering "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished React Native and Flutter app builds for under $20"
+          },
+          {
+            "type": "text",
+            "text": " at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "text": "—giving students an affordable holiday boost to level up their portfolios before internship applications open."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Why Tutorial Clones Hurt Your Developer Portfolio"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Hiring managers review hundreds of student GitHub profiles every semester. When they open a repository and see boilerplate tutorial code, it tells them you know how to follow instructions—not how to architect a scalable product."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "By starting with a production-grade foundation from "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "text": ", you shift your focus from repetitive UI setup to meaningful engineering:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Study Real Production Architecture:"
+          },
+          {
+            "type": "text",
+            "text": " Instead of guessing how multi-screen navigation, reusable components, and clean state flows are organized, you can inspect and learn directly from finished "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "text": " codebases."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Ship Complex Features Faster:"
+          },
+          {
+            "type": "text",
+            "text": " Spend your time integrating live APIs, Firebase/Supabase backends, payment gateways, or custom animations on top of an already polished "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "text": " or "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "text": " interface."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Demonstrate Full-Stack Ownership:"
+          },
+          {
+            "type": "text",
+            "text": " Recruiters love seeing deployed apps with thoughtful UX. With "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "text": " templates, you can customize branding, add unique features, and publish a live demo link on your resume in days."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "How to Turn a Zemenay Tech Template Into an Interview-Winning Project"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Buying a template shouldn't mean copying and pasting without learning. Here is the exact 4-step workflow students can use with any of the "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 builds at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              },
+              {
+                "type": "bold"
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "text": " to create a portfolio piece you can proudly walk through in technical interviews:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "1."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Pick a Niche That Matches Your Target Companies:"
+          },
+          {
+            "type": "text",
+            "text": " Browse "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech’s"
+          },
+          {
+            "type": "text",
+            "text": " catalog of 27 apps and choose a domain you care about—whether it is fintech, e-commerce, health tracking, booking systems, or social networking."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "2."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Reverse-Engineer the Codebase:"
+          },
+          {
+            "type": "text",
+            "text": " Clone the "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "text": " or "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "text": " repository locally and trace how "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "text": " structured the folder hierarchy, styling system, and screen transitions."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "3."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Add Your Own Backend & Custom Logic:"
+          },
+          {
+            "type": "text",
+            "text": " Connect a real database, build a custom REST or GraphQL API, or add an AI feature. This ensures your GitHub commit history shows genuine problem-solving and original engineering."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "4."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": ""
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Document Your Architecture in the README:"
+          },
+          {
+            "type": "text",
+            "text": " Write a clear case study explaining the tech stack, the challenges you solved while extending the "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "text": " template, and include screenshots or a short screen-recording demo."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "A Student-Friendly Price Tag (Less Than a Textbook or Coffee Run)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "As a student, every dollar counts. Commercial app templates typically sell for $79 to $199+, putting them completely out of reach on a student budget."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "This holiday season, "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "text": " has made all "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 complete mobile app builds available for less than $20"
+          },
+          {
+            "type": "text",
+            "text": "—making it one of the smartest, cheapest investments you can make in your career (or a great practical Christmas gift to ask for from family)."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Start Building Your Portfolio Today with Zemenay Tech"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Whether you are a computer science freshman learning "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "text": ", a bootcamp grad mastering "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "text": ", or a self-taught developer preparing for 2027 tech interviews, working with real-world code is the fastest way to grow."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Explore all "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished React Native and Flutter app builds for under $20"
+          },
+          {
+            "type": "text",
+            "text": " right now at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": ""
+                }
+              },
+              {
+                "type": "bold"
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "text": " and turn your winter break into your strongest portfolio upgrade yet!"
+          }
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-10T11:55:59.309Z",
+  "updatedAt": "2026-12-10T11:56:21.831Z",
   "meta": {
     "title": "How Students Can Build a Standout App Portfolio for Under $20 Using Zemenay Tech Templates",
     "slug": "student-app-portfolio-under-20-zemenay-tech",
@@ -20,6 +820,6 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 5
+    "readTimeMinutes": 4
   }
 }
