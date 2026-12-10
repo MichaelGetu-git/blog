@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -852,7 +852,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T13:15:42.482Z",
+  "updatedAt": "2026-12-10T13:16:54.658Z",
   "meta": {
     "title": "Launch Your Startup MVP Before New Year’s: 27 Finished App Builds Under $20 from Zemenay",
     "slug": "launch-startup-mvp-under-20-with-zemenay",
@@ -863,6 +863,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 3
-  }
+    "readTimeMinutes": 3,
+    "publishedAt": "2026-12-10T13:16:54.658Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-10-launch-startup-mvp-under-20-with-zemenay-2026.mdx",
+      "sha": "453dcb272f757e1dba1f9e514a4c72db8f28ef37",
+      "publishedAt": "2026-12-10T13:16:54.658Z"
+    }
+  },
+  "lastPublishedSha": "453dcb272f757e1dba1f9e514a4c72db8f28ef37",
+  "publishedPath": "blog/Dec 2026/2026-12-10-launch-startup-mvp-under-20-with-zemenay-2026.mdx"
 }
