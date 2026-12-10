@@ -1,0 +1,25 @@
+{
+  "repoId": "zemenay",
+  "status": "draft",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-10T12:12:01.392Z",
+  "meta": {
+    "title": "Building from Scratch vs. Zemenay Tech’s $20 App Templates: Which Saves More Time?",
+    "slug": "building-from-scratch-vs-zemenay-tech-app-templates",
+    "summary": "Building from scratch vs. using ready-made mobile templates? Compare time, effort, and cost between zero-to-one builds and Zemenay Tech’s 27 React Native and Flutter app builds under $20.",
+    "tags": [
+      "software-engineering",
+      "productivity"
+    ],
+    "author": "Amir Abdulnasser",
+    "date": "2026-12-10",
+    "readTimeMinutes": 5
+  }
+}
