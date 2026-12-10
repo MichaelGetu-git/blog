@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -820,7 +820,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T13:21:10.692Z",
+  "updatedAt": "2026-12-10T13:21:25.838Z",
   "meta": {
     "title": "How Students Can Build a Standout App Portfolio for Under $20 Using Zemenay Tech Templates",
     "slug": "student-app-portfolio-under-20-zemenay-tech",
@@ -831,6 +831,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 4
-  }
+    "readTimeMinutes": 4,
+    "publishedAt": "2026-12-10T13:21:25.838Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-10-student-app-portfolio-under-20-zemenay-tech-2026.mdx",
+      "sha": "038a023f6b6727df112498ba07ea5f7740c7afb1",
+      "publishedAt": "2026-12-10T13:21:25.838Z"
+    }
+  },
+  "lastPublishedSha": "038a023f6b6727df112498ba07ea5f7740c7afb1",
+  "publishedPath": "blog/Dec 2026/2026-12-10-student-app-portfolio-under-20-zemenay-tech-2026.mdx"
 }
