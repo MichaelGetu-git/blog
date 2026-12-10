@@ -1,0 +1,25 @@
+{
+  "repoId": "zemenay",
+  "status": "draft",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-10T11:58:38.016Z",
+  "meta": {
+    "title": "Launch Your Startup MVP Before New Year’s: 27 Finished App Builds Under $20 from Zemenay",
+    "slug": "launch-startup-mvp-under-20-with-zemenay",
+    "summary": "Stop spending thousands on initial prototyping. Entrepreneurs can launch a startup MVP before New Year’s using 27 finished React Native and Flutter app builds under $20 from Zemenay Tech.",
+    "tags": [
+      "startup",
+      "entrepreneurship"
+    ],
+    "author": "Amir Abdulnasser",
+    "date": "2026-12-10",
+    "readTimeMinutes": 5
+  }
+}
