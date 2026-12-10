@@ -397,6 +397,12 @@
         "type": "paragraph",
         "attrs": {
           "textAlign": null
+        }
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
         },
         "content": [
           {
@@ -468,7 +474,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T12:59:21.798Z",
+  "updatedAt": "2026-12-10T12:59:42.778Z",
   "lastPublishedSha": "331d9fff27d59a6aa34b52d0076ce8bb3471720a",
   "publishedPath": "blog/Dec 2026/2026-12-10-best-christmas-gift-developers-app-templates-under-20-dollars-2026.mdx",
   "publications": {
