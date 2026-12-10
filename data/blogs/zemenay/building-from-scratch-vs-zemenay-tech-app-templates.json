@@ -191,40 +191,6 @@
         ]
       },
       {
-        "type": "paragraph",
-        "attrs": {
-          "textAlign": null
-        },
-        "content": [
-          {
-            "type": "hardBreak",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "",
-                  "fontFamily": "",
-                  "color": "black"
-                }
-              }
-            ]
-          },
-          {
-            "type": "hardBreak",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "",
-                  "fontFamily": "",
-                  "color": "black"
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "type": "heading",
         "attrs": {
           "textAlign": null,
@@ -266,40 +232,6 @@
               }
             ],
             "text": "Starting with a blank repository gives you complete control over every line of code from day one. For certain projects, that control is worthwhile."
-          }
-        ]
-      },
-      {
-        "type": "paragraph",
-        "attrs": {
-          "textAlign": null
-        },
-        "content": [
-          {
-            "type": "hardBreak",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "",
-                  "fontFamily": "",
-                  "color": "black"
-                }
-              }
-            ]
-          },
-          {
-            "type": "hardBreak",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "",
-                  "fontFamily": "",
-                  "color": "black"
-                }
-              }
-            ]
           }
         ]
       },
@@ -2060,7 +1992,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T12:15:04.937Z",
+  "updatedAt": "2026-12-10T13:07:08.555Z",
   "meta": {
     "title": "Building from Scratch vs. Zemenay Tech’s $20 App Templates: Which Saves More Time?",
     "slug": "building-from-scratch-vs-zemenay-tech-app-templates",
