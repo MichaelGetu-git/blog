@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -1587,7 +1587,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10T13:13:25.142Z",
+  "updatedAt": "2026-12-10T13:13:35.261Z",
   "meta": {
     "title": "How Freelancers Can Deliver Client Apps 10x Faster with Zemenay Tech’s Under-$20 Builds",
     "slug": "freelancers-deliver-apps-faster-zemenay-tech",
@@ -1598,6 +1598,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 4
-  }
+    "readTimeMinutes": 4,
+    "publishedAt": "2026-12-10T13:13:35.261Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-10-freelancers-deliver-apps-faster-zemenay-tech-2026.mdx",
+      "sha": "6914edc23965a0d003cd43919797e53aaac86c57",
+      "publishedAt": "2026-12-10T13:13:35.261Z"
+    }
+  },
+  "lastPublishedSha": "6914edc23965a0d003cd43919797e53aaac86c57",
+  "publishedPath": "blog/Dec 2026/2026-12-10-freelancers-deliver-apps-faster-zemenay-tech-2026.mdx"
 }
