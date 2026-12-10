@@ -5,11 +5,2062 @@
     "type": "doc",
     "content": [
       {
-        "type": "paragraph"
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Every developer, student, and founder faces the same crossroads before starting a mobile project: "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "do you build every screen and navigation flow from scratch, or do you start from a finished app build and customize it to fit your vision?"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Building from scratch feels clean and pure—until you realize how much time goes into setting up folders, designing screens, wiring navigation, and building repetitive UI layouts before you touch your core product logic. This holiday season, "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " makes starting from a solid foundation effortless by offering "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished mobile app builds in React Native and Flutter for under $20"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "Zemenay Tech Products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": ". Whether you are gifting yourself a head start for Christmas or picking up a practical tool for a friend, seeing how the two approaches compare can save you serious hours."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Building from Scratch: Pros and Time Trade-Offs"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Starting with a blank repository gives you complete control over every line of code from day one. For certain projects, that control is worthwhile."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Where it shines:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Custom animations, specialized rendering engines, strict internal architecture rules, or deep educational exercises where writing every UI component yourself is the point."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Where it costs time:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Initial UI scaffolding, screen layouts, navigation wiring, and visual polish take noticeably longer—especially when balancing work, school, or side-project deadlines."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Best for:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Engineers with plenty of runway who need a bespoke interface or are learning fundamentals by coding every element by hand."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Starting with Zemenay Tech’s Under-$20 Builds: Pros and Time Trade-Offs"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Starting with one of "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech’s"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished React Native and Flutter builds"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " flips the early timeline. Instead of spending your first stretch of hours building baseline screens, you begin with a working visual and structural foundation that you can adapt."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Where it shines:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Rapid prototyping, MVP validation, student portfolio projects, and client or side-project sprints where getting a working build in front of people quickly matters."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Under-$20 Holiday Price:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Commercial templates can run steep prices, whereas "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " prices these finished builds under $20—less than many everyday holiday treats—making it easy to experiment or share a practical gift with a coder, student, or entrepreneur."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Where it requires care:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " You still need to inspect the codebase, swap in your branding and business logic, connect your backend or APIs, and test thoroughly rather than shipping untouched placeholder flows."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "10.0pt",
+                  "fontFamily": "Symbol",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "·        "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Best for:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Developers, students, and entrepreneurs who want to move past setup friction and spend their energy on real features, integrations, and user feedback."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Side-by-Side Comparison: Scratch vs. Zemenay Tech"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "content": [
+          {
+            "type": "tableRow",
+            "content": [
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "\"Calibri\",sans-serif",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Factor"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "\"Calibri\",sans-serif",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Building from Scratch"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "\"Calibri\",sans-serif",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Zemenay Tech ($20 Builds)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "tableRow",
+            "content": [
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Initial Setup & UI"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "High time investment from blank files"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Faster start with finished layouts"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "tableRow",
+            "content": [
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Upfront Cost"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Free code, higher time/opportunity cost"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Under $20 at "
+                      },
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://zemenaytech.com/products",
+                              "target": "_blank",
+                              "rel": "noopener noreferrer nofollow",
+                              "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                              "title": null
+                            }
+                          },
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#0B57D0"
+                            }
+                          },
+                          {
+                            "type": "underline"
+                          }
+                        ],
+                        "text": "Zemenay Tech Products"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "tableRow",
+            "content": [
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Stacks Available"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Any stack you configure"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "React Native"
+                      },
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": " & "
+                      },
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Flutter"
+                      },
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": " (27 builds)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "tableRow",
+            "content": [
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          },
+                          {
+                            "type": "bold"
+                          }
+                        ],
+                        "text": "Customization"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Unlimited from line one"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableCell",
+                "attrs": {
+                  "colspan": 1,
+                  "rowspan": 1,
+                  "colwidth": null,
+                  "align": null
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "textAlign": null
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "textStyle",
+                            "attrs": {
+                              "fontSize": "",
+                              "fontFamily": "",
+                              "color": "#1F1F1F"
+                            }
+                          }
+                        ],
+                        "text": "Adapt UI, logic & backend to your needs"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "How to Decide Which Approach Fits Your Project"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Use this quick rule of thumb before you write your first commit:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          },
+          {
+            "type": "hardBreak",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "1."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Choose from scratch"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " if the project's primary value is a one-of-a-kind visual system or a strict learning exercise where building every basic screen yourself is mandatory."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "2."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Choose a Zemenay Tech build"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " if your goal is shipping a prototype, building a portfolio app around custom backend/API features, or testing a startup idea before the new year without getting bogged down in repetitive UI setup."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "3."
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "7pt",
+                  "fontFamily": "\"Times New Roman\"",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "     "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Hybrid approach:"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " Start from a "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "React Native"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " or "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Flutter"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " build to get a working app running fast, then refactor or custom-build specific modules as real user needs emerge."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Get a Head Start with Zemenay Tech This Holiday Season"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Time is the one resource no developer, student, or founder can buy more of—so spending less of it on repetitive setup is one of the smartest holiday upgrades you can make."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "Browse all "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "27 finished React Native and Flutter app builds for under $20"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " right now at "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              },
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "#0B57D0"
+                }
+              },
+              {
+                "type": "bold"
+              },
+              {
+                "type": "underline"
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " and decide how fast you want to build with "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              },
+              {
+                "type": "bold"
+              }
+            ],
+            "text": "Zemenay Tech"
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "",
+                  "fontFamily": "",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": "."
+          }
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-10T12:12:01.392Z",
+  "updatedAt": "2026-12-10T12:12:44.103Z",
   "meta": {
     "title": "Building from Scratch vs. Zemenay Tech’s $20 App Templates: Which Saves More Time?",
     "slug": "building-from-scratch-vs-zemenay-tech-app-templates",
@@ -20,6 +2071,6 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-10",
-    "readTimeMinutes": 5
+    "readTimeMinutes": 4
   }
 }
