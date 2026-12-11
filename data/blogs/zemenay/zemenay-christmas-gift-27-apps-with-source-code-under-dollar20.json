@@ -5,11 +5,592 @@
     "type": "doc",
     "content": [
       {
-        "type": "paragraph"
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Zemenay's Christmas Gift: 27 Ready-Made Mobile Apps, All Under $20 "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "As well as gifts to give others, there's always value in buying a gift for yourself. So we thought we'd offer all 27 of our ready-made apps with source code, for under $20 each. All the apps are written in either Flutter or React Native."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Whether you want to add to your body of work as a developer, complete a final-year project, or start your own business, there's a good chance one of these will be a very beneficial investment in yourself."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "[IMAGE: Various screenshots of Zemenay apps displayed on phone screens, with Christmas baubles and other decorations. \"27 Apps Under $20\" and \"Zemenay Christmas Sale\".]"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Alt text: 27 ready-made mobile apps, all with source code, for under $20 each"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "About Zemenay's Christmas App Sale "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "All of our apps are 100% functional, and all that remains is to apply your own branding and release to the relevant stores. Normally it would take several months to design, develop, test and fix bugs in even a fairly basic app. So all that legwork has been completed for you."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "So we are selling all the apps in our catalog for under $20. So yes, very cheap ready-made apps, but high quality, using the best and most widely used technologies available (Flutter and React Native)."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "👉 See all 27 apps available here: "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Benefits of buying one of our ready-made apps:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "1. Save several months of programming "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "It's not unusual for a group of developers to spend 3-6 months developing an app. By purchasing one of our ready-made apps you have a functioning app straight away, and only need to spend time changing elements to suit your requirements."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "2. All source code included "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "There is no subscription fee to use any of our apps, and you receive all the source code. So you are free to look at it, alter it to suit your requirements, and re-brand as desired. We feel that makes us one of the leading sources for buying app source code."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "3. Flutter or React Native "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "All our apps fall into one of these two categories. Both allow you to write code once, and deploy to both Android and iOS devices. So maximum market penetration with minimum effort. "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "4. Very cheap "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Depending on complexity, the cost of having an app designed and developed from scratch can easily run into many thousands of dollars. So for less than the cost of a nice meal out you can have the foundation for a very successful business."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Who should take advantage of this offer? "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "🎁 Developers "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Any app will be a valuable addition to a CV, can form the basis of work for a client, or can be further modified to form the basis of your own business. There's also plenty to learn by studying a well-written, production-ready app, particularly if you are trying to learn Flutter or React Native."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "🎓 Students "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "With all the other things going on over Christmas, it can be difficult to find time to research and complete a final year project. Having an existing, fully functional app to study and build upon is ideal. Over the Christmas period you can get to grips with the various aspects of an app such as screens, navigation, data storage, calling external APIs, and so on."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "🚀 Entrepreneurs "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "If you have an idea for a business but lack the technical skills, or don't want to employ developers, then one of our ready-made business apps could be ideal. Change the branding to suit, hook up to appropriate back-end systems, and begin marketing to prospective customers from January."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "[Optional image: Developer, student and entrepreneur, each presenting a gift, all bearing Zemenay logo]"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Uses for one of our apps "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "There are many possibilities, including: "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Re-brand and sell on the Google and Apple stores"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Change to meet client requirements and sell as a development service"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Study to improve your knowledge of Flutter or React Native"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Develop for inclusion in a course project, adding extra features"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Create an MVP to test the viability of your business concept"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Pick features from a number of different apps and combine them"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "All you need to do is: "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Go to "
+          },
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Choose one or more of the 27 apps to suit your requirements"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Pay (under $20!) and download the source code"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Spend time modifying, re-branding, and preparing for release in 2027."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "It stands to reason that whatever you buy as a Christmas present will be largely forgotten after a few weeks, at the latest. But an app from Zemenay could generate income for years to come, whether from skills gained, work done for clients, marks achieved, or income from your own business. And with all our apps at such low prices, there is little excuse to wait!"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Of course, we expect prices to rise when the Christmas season is over. So now is the time if you want access to any of our 27 apps for under $20."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Take advantage of this special offer and give yourself a head-start on 2027."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "link",
+                "attrs": {
+                  "href": "https://zemenaytech.com/products",
+                  "target": "_blank",
+                  "rel": "noopener noreferrer nofollow",
+                  "class": "text-blue-600 underline hover:text-blue-800 transition-colors",
+                  "title": null
+                }
+              }
+            ],
+            "text": "https://zemenaytech.com/products"
+          },
+          {
+            "type": "text",
+            "text": " "
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Wishing you all a very happy Christmas! "
+          }
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-11T11:51:09.666Z",
+  "updatedAt": "2026-12-11T11:54:12.165Z",
   "meta": {
     "title": "Zemenay Christmas Gift: 27 Apps With Source Code Under $20",
     "slug": "zemenay-christmas-gift-27-apps-with-source-code-under-dollar20",
