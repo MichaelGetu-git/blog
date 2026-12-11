@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -589,7 +589,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-11T12:44:18.632Z",
+  "updatedAt": "2026-12-11T12:44:19.873Z",
   "meta": {
     "title": "Zemenay Christmas Gift: 27 Apps With Source Code Under $20",
     "slug": "zemenay-christmas-gift-27-apps-with-source-code-under-dollar20",
@@ -599,6 +599,16 @@
     ],
     "author": "Brook Lemma",
     "date": "2026-12-11",
-    "readTimeMinutes": 5
-  }
+    "readTimeMinutes": 5,
+    "publishedAt": "2026-12-11T12:44:19.873Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-11-zemenay-christmas-gift-27-apps-with-source-code-under-dollar20-2026.mdx",
+      "sha": "703224c09945657a8a2afbfd54a671f9c3a496b3",
+      "publishedAt": "2026-12-11T12:44:19.873Z"
+    }
+  },
+  "lastPublishedSha": "703224c09945657a8a2afbfd54a671f9c3a496b3",
+  "publishedPath": "blog/Dec 2026/2026-12-11-zemenay-christmas-gift-27-apps-with-source-code-under-dollar20-2026.mdx"
 }
