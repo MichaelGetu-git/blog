@@ -1,0 +1,76 @@
+---
+slug: android-app-source-code-customize-publish-zemenay
+title: "Android App Source Code: How to Customize and Publish a Zemenay App"
+authors: [Brook]
+tags: [zemenay, android-app-source-code, customize-app, publish-app, tutorial]
+description: "A practical tutorial on customizing Android app source code from Zemenay, from changing the package name and icon to building a release for Google Play."
+---
+
+You've got Android app source code from Zemenay sitting on your machine. Now what?
+
+This is a practical, no-fluff walkthrough of how to customize it and publish it as your own app on Google Play.
+
+{/* truncate */}
+
+![Person holding black Android smartphone](https://images.unsplash.com/photo-1599016012665-13b74bb3b528?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Before you start
+
+Make sure you have:
+
+- The Flutter SDK, or Node.js with the React Native tools, depending on the app
+- Android Studio with the Android SDK
+- An Android emulator, or a phone with developer mode turned on
+
+## Step 1: Run the original app
+
+Before you change anything, run the app exactly as it is. This confirms your setup works and shows you what the app does. If something breaks later, you'll know it was you and not the environment.
+
+## Step 2: Change the package name
+
+Your app needs a unique ID. Look for `applicationId` in the Android build settings and change it to something like `com.yourcompany.yourapp`. Some projects reference the package name in other files too, so search the whole project for the old name.
+
+## Step 3: Update the app name
+
+This is the label under the app icon. In Android projects it's usually set in the manifest or a strings resource file.
+
+## Step 4: Replace the app icon
+
+You need the icon in several sizes. Android Studio's Image Asset tool can generate all of them from a single image, which saves a lot of fiddling.
+
+![A computer screen with a lot of text on it](https://images.unsplash.com/photo-1687603858673-a08a2dc2302c?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Step 5: Change colours and fonts
+
+Find the theme file in the Flutter or React Native code and update the main colours and fonts to match your brand.
+
+## Step 6: Edit content and features
+
+Update the text and images, and add or remove whatever features you need. [Get Android-ready source code here](https://zemenaytech.com/products).
+
+## Step 7: Create a signing key
+
+Google Play requires apps to be signed. Generate a keystore and keep it somewhere safe. Seriously safe. You'll need the same key for every future update, and losing it is a genuinely painful problem.
+
+## Step 8: Build the release
+
+Build an Android App Bundle (`.aab`). In Flutter, that's `flutter build appbundle`. In React Native, use the Gradle `bundleRelease` task.
+
+## Step 9: Upload to Google Play
+
+Create your app in the Google Play Console, upload the bundle, fill in the listing and submit.
+
+![Person holding white Samsung Galaxy note 8](https://images.unsplash.com/photo-1605170439002-90845e8c0137?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Mistakes we see a lot
+
+- Forgetting to change the package name
+- Losing the signing key
+- Leaving test data or placeholder text in the app
+- Not testing the release build before uploading it
+
+## That's all that stands between you and Google Play
+
+With Android source code from Zemenay, those nine steps are really all there is between you and your own app on the Play Store.
+
+[Get your Zemenay app today](https://zemenaytech.com/products).

@@ -92,3 +92,568 @@ travel-guide:
   label: Travel Guide
   permalink: /travel-guide
   description: Comprehensive travel guides and destination information
+
+zemenay:
+  label: Zemenay
+  permalink: /zemenay
+  description: Posts about Zemenay products
+
+buy-ready-made-software:
+  label: Buy ready-made software
+  permalink: /buy-ready-made-software
+  description: Posts about buy ready-made software
+
+website-designer:
+  label: Website designer
+  permalink: /website-designer
+  description: Posts about website designer
+
+cost-comparison:
+  label: Cost comparison
+  permalink: /cost-comparison
+  description: Posts about cost comparison
+
+digital-presence:
+  label: Digital presence
+  permalink: /digital-presence
+  description: Posts about digital presence
+
+website-projects-with-source-code:
+  label: Website projects with source code
+  permalink: /website-projects-with-source-code
+  description: Posts about website projects with source code
+
+web-development:
+  label: Web development
+  permalink: /web-development
+  description: Posts about web development
+
+developers:
+  label: Developers
+  permalink: /developers
+  description: Posts about developers
+
+source-code:
+  label: Source code
+  permalink: /source-code
+  description: Posts about source code
+
+ready-made-websites-for-sale:
+  label: Ready-made websites for sale
+  permalink: /ready-made-websites-for-sale
+  description: Posts about ready-made websites for sale
+
+website-templates:
+  label: Website templates
+  permalink: /website-templates
+  description: Posts about website templates
+
+websites:
+  label: Websites
+  permalink: /websites
+  description: Posts about websites
+
+mobile-apps:
+  label: Mobile apps
+  permalink: /mobile-apps
+  description: Posts about mobile apps
+
+customized-software:
+  label: Customized software
+  permalink: /customized-software
+  description: Posts about customized software
+
+budget-software:
+  label: Budget software
+  permalink: /budget-software
+  description: Posts about budget software
+
+custom-app:
+  label: Custom app
+  permalink: /custom-app
+  description: Posts about custom app
+
+affordable-development:
+  label: Affordable development
+  permalink: /affordable-development
+  description: Posts about affordable development
+
+affordable-software-solutions:
+  label: Affordable software solutions
+  permalink: /affordable-software-solutions
+  description: Posts about affordable software solutions
+
+small-businesses:
+  label: Small businesses
+  permalink: /small-businesses
+  description: Posts about small businesses
+
+africa:
+  label: Africa
+  permalink: /africa
+  description: Posts about africa
+
+pre-built-software-applications:
+  label: Pre-built software applications
+  permalink: /pre-built-software-applications
+  description: Posts about pre-built software applications
+
+founders:
+  label: Founders
+  permalink: /founders
+  description: Posts about founders
+
+startups:
+  label: Startups
+  permalink: /startups
+  description: Posts about startups
+
+build-vs-buy:
+  label: Build vs buy
+  permalink: /build-vs-buy
+  description: Posts about build vs buy
+
+customizable-software-projects:
+  label: Customizable software projects
+  permalink: /customizable-software-projects
+  description: Posts about customizable software projects
+
+rebrand-app:
+  label: Rebrand app
+  permalink: /rebrand-app
+  description: Posts about rebrand app
+
+white-label:
+  label: White-label
+  permalink: /white-label
+  description: Posts about white-label
+
+branding:
+  label: Branding
+  permalink: /branding
+  description: Posts about branding
+
+ready-made-business-software:
+  label: Ready-made business software
+  permalink: /ready-made-business-software
+  description: Posts about ready-made business software
+
+business-apps:
+  label: Business apps
+  permalink: /business-apps
+  description: Posts about business apps
+
+small-business:
+  label: Small business
+  permalink: /small-business
+  description: Posts about small business
+
+startup:
+  label: Startup
+  permalink: /startup
+  description: Posts about startup
+
+software-projects-with-source-code:
+  label: Software projects with source code
+  permalink: /software-projects-with-source-code
+  description: Posts about software projects with source code
+
+reading-code:
+  label: Reading code
+  permalink: /reading-code
+  description: Posts about reading code
+
+learning-to-code:
+  label: Learning to code
+  permalink: /learning-to-code
+  description: Posts about learning to code
+
+free-source-code:
+  label: Free source code
+  permalink: /free-source-code
+  description: Posts about free source code
+
+free-software-source-code:
+  label: Free software source code
+  permalink: /free-software-source-code
+  description: Posts about free software source code
+
+affordable-projects:
+  label: Affordable projects
+  permalink: /affordable-projects
+  description: Posts about affordable projects
+
+open-source:
+  label: Open-source
+  permalink: /open-source
+  description: Posts about open-source
+
+mobile-application-projects-with-source-code:
+  label: Mobile application projects with source code
+  permalink: /mobile-application-projects-with-source-code
+  description: Posts about mobile application projects with source code
+
+computer-science-students:
+  label: Computer science students
+  permalink: /computer-science-students
+  description: Posts about computer science students
+
+cs-projects:
+  label: CS projects
+  permalink: /cs-projects
+  description: Posts about cs projects
+
+software-projects-for-students:
+  label: Software projects for students
+  permalink: /software-projects-for-students
+  description: Posts about software projects for students
+
+learn-flutter:
+  label: Learn Flutter
+  permalink: /learn-flutter
+  description: Posts about learn flutter
+
+learn-react-native:
+  label: Learn React Native
+  permalink: /learn-react-native
+  description: Posts about learn react native
+
+students:
+  label: Students
+  permalink: /students
+  description: Posts about students
+
+final-year-software-projects:
+  label: Final-year software projects
+  permalink: /final-year-software-projects
+  description: Posts about final-year software projects
+
+final-year-projects:
+  label: Final-year projects
+  permalink: /final-year-projects
+  description: Posts about final-year projects
+
+ready-made-mobile-app-templates:
+  label: Ready-made mobile app templates
+  permalink: /ready-made-mobile-app-templates
+  description: Posts about ready-made mobile app templates
+
+mvp:
+  label: MVP
+  permalink: /mvp
+  description: Posts about mvp
+
+mobile-application-templates:
+  label: Mobile application templates
+  permalink: /mobile-application-templates
+  description: Posts about mobile application templates
+
+app-development:
+  label: App development
+  permalink: /app-development
+  description: Posts about app development
+
+productivity:
+  label: Productivity
+  permalink: /productivity
+  description: Posts about productivity
+
+flutter:
+  label: Flutter
+  permalink: /flutter
+  description: Posts about flutter
+
+react-native:
+  label: React Native
+  permalink: /react-native
+  description: Posts about react native
+
+flutter-vs-react-native:
+  label: Flutter vs React Native
+  permalink: /flutter-vs-react-native
+  description: Posts about flutter vs react native
+
+mobile-app-templates:
+  label: Mobile app templates
+  permalink: /mobile-app-templates
+  description: Posts about mobile app templates
+
+frameworks:
+  label: Frameworks
+  permalink: /frameworks
+  description: Posts about frameworks
+
+cross-platform:
+  label: Cross-platform
+  permalink: /cross-platform
+  description: Posts about cross-platform
+
+ios-app-source-code:
+  label: iOS app source code
+  permalink: /ios-app-source-code
+  description: Posts about ios app source code
+
+beginners-guide:
+  label: Beginners guide
+  permalink: /beginners-guide
+  description: Posts about beginners guide
+
+xcode:
+  label: Xcode
+  permalink: /xcode
+  description: Posts about xcode
+
+android-app-source-code:
+  label: Android app source code
+  permalink: /android-app-source-code
+  description: Posts about android app source code
+
+customize-app:
+  label: Customize app
+  permalink: /customize-app
+  description: Posts about customize app
+
+publish-app:
+  label: Publish app
+  permalink: /publish-app
+  description: Posts about publish app
+
+tutorial:
+  label: Tutorial
+  permalink: /tutorial
+  description: Posts about tutorial
+
+ready-made-ios-applications:
+  label: Ready-made iOS applications
+  permalink: /ready-made-ios-applications
+  description: Posts about ready-made ios applications
+
+app-store:
+  label: App store
+  permalink: /app-store
+  description: Posts about app store
+
+iphone-apps:
+  label: iPhone apps
+  permalink: /iphone-apps
+  description: Posts about iphone apps
+
+ready-made-android-applications:
+  label: Ready-made Android applications
+  permalink: /ready-made-android-applications
+  description: Posts about ready-made android applications
+
+google-play:
+  label: Google play
+  permalink: /google-play
+  description: Posts about google play
+
+complete-apps-with-source-code:
+  label: Complete apps with source code
+  permalink: /complete-apps-with-source-code
+  description: Posts about complete apps with source code
+
+project-structure:
+  label: Project structure
+  permalink: /project-structure
+  description: Posts about project structure
+
+low-cost-mobile-applications:
+  label: Low-cost mobile applications
+  permalink: /low-cost-mobile-applications
+  description: Posts about low-cost mobile applications
+
+app-design:
+  label: App design
+  permalink: /app-design
+  description: Posts about app design
+
+ui:
+  label: UI
+  permalink: /ui
+  description: Posts about ui
+
+affordable-apps:
+  label: Affordable apps
+  permalink: /affordable-apps
+  description: Posts about affordable apps
+
+affordable-mobile-applications:
+  label: Affordable mobile applications
+  permalink: /affordable-mobile-applications
+  description: Posts about affordable mobile applications
+
+pricing:
+  label: Pricing
+  permalink: /pricing
+  description: Posts about pricing
+
+cheap-apps:
+  label: Cheap apps
+  permalink: /cheap-apps
+  description: Posts about cheap apps
+
+apps-for-sale-with-source-code:
+  label: Apps for sale with source code
+  permalink: /apps-for-sale-with-source-code
+  description: Posts about apps for sale with source code
+
+app-collection:
+  label: App collection
+  permalink: /app-collection
+  description: Posts about app collection
+
+fully-developed-ready-made-apps-for-sale:
+  label: Fully developed ready-made apps for sale
+  permalink: /fully-developed-ready-made-apps-for-sale
+  description: Posts about fully developed ready-made apps for sale
+
+save-time:
+  label: Save time
+  permalink: /save-time
+  description: Posts about save time
+
+buy-mobile-app-source-code:
+  label: Buy mobile app source code
+  permalink: /buy-mobile-app-source-code
+  description: Posts about buy mobile app source code
+
+app-development-cost:
+  label: App development cost
+  permalink: /app-development-cost
+  description: Posts about app development cost
+
+app-source-code-for-sale:
+  label: App source code for sale
+  permalink: /app-source-code-for-sale
+  description: Posts about app source code for sale
+
+buy-ready-made-mobile-apps:
+  label: Buy ready-made mobile apps
+  permalink: /buy-ready-made-mobile-apps
+  description: Posts about buy ready-made mobile apps
+
+buying-guide:
+  label: Buying guide
+  permalink: /buying-guide
+  description: Posts about buying guide
+
+complete-app-projects:
+  label: Complete app projects
+  permalink: /complete-app-projects
+  description: Posts about complete app projects
+
+christmas-break:
+  label: Christmas break
+  permalink: /christmas-break
+  description: Posts about christmas break
+
+launch-an-app:
+  label: Launch an app
+  permalink: /launch-an-app
+  description: Posts about launch an app
+
+christmas-sale:
+  label: Christmas sale
+  permalink: /christmas-sale
+  description: Posts about christmas sale
+
+ready-made-app-source-code:
+  label: Ready-made app source code
+  permalink: /ready-made-app-source-code
+  description: Posts about ready-made app source code
+
+holiday-coding:
+  label: Holiday coding
+  permalink: /holiday-coding
+  description: Posts about holiday coding
+
+download-source-code:
+  label: Download source code
+  permalink: /download-source-code
+  description: Posts about download source code
+
+customizable-apps-for-sale:
+  label: Customizable apps for sale
+  permalink: /customizable-apps-for-sale
+  description: Posts about customizable apps for sale
+
+side-project:
+  label: Side project
+  permalink: /side-project
+  description: Posts about side project
+
+new-year:
+  label: New year
+  permalink: /new-year
+  description: Posts about new year
+
+affordable-ready-made-software:
+  label: Affordable ready-made software
+  permalink: /affordable-ready-made-software
+  description: Posts about affordable ready-made software
+
+year-end-sale:
+  label: Year-end sale
+  permalink: /year-end-sale
+  description: Posts about year-end sale
+
+software:
+  label: Software
+  permalink: /software
+  description: Posts about software
+
+christmas-gift:
+  label: Christmas gift
+  permalink: /christmas-gift
+  description: Posts about christmas gift
+
+coders:
+  label: Coders
+  permalink: /coders
+  description: Posts about coders
+
+app-source-code:
+  label: App source code
+  permalink: /app-source-code
+  description: Posts about app source code
+
+christmas:
+  label: Christmas
+  permalink: /christmas
+  description: Posts about christmas
+
+entrepreneurs:
+  label: Entrepreneurs
+  permalink: /entrepreneurs
+  description: Posts about entrepreneurs
+
+fully-developed-mobile-apps-for-sale:
+  label: Fully developed mobile apps for sale
+  permalink: /fully-developed-mobile-apps-for-sale
+  description: Posts about fully developed mobile apps for sale
+
+holiday-deal:
+  label: Holiday deal
+  permalink: /holiday-deal
+  description: Posts about holiday deal
+
+cheap-apps-for-sale:
+  label: Cheap apps for sale
+  permalink: /cheap-apps-for-sale
+  description: Posts about cheap apps for sale
+
+ready-made-apps:
+  label: Ready-made apps
+  permalink: /ready-made-apps
+  description: Posts about ready-made apps
+
+buy-app-source-code:
+  label: Buy app source code
+  permalink: /buy-app-source-code
+  description: Posts about buy app source code
+
+ready-made-mobile-apps:
+  label: Ready-made mobile apps
+  permalink: /ready-made-mobile-apps
+  description: Posts about ready-made mobile apps

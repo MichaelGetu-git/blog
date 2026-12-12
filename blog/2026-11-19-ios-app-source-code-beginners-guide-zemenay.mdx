@@ -1,0 +1,62 @@
+---
+slug: ios-app-source-code-beginners-guide-zemenay
+title: "iOS App Source Code: A Beginner's Guide With Zemenay Projects"
+authors: [Brook]
+tags: [zemenay, ios-app-source-code, beginners-guide, xcode, flutter, react-native]
+description: "New to iOS development? This beginner's guide explains how to work with iOS app source code using Zemenay's Flutter and React Native projects."
+---
+
+iOS development can feel intimidating when you're new to it. Xcode, provisioning profiles, certificates, App Store rules. It's a lot of unfamiliar words at once.
+
+The good news is that starting from a working app makes the iOS side much easier to learn. When something goes wrong, you know the app itself was fine, so the problem is somewhere in the setup, and that narrows things down a lot.
+
+{/* truncate */}
+
+![Black iPhone 5 on white textile](https://images.unsplash.com/photo-1610034499386-e70758847b99?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## How cross-platform code turns into an iOS app
+
+Zemenay apps are written in Flutter or React Native. Most of your work happens in Dart or JavaScript, and that code is shared between Android and iOS. Inside the project there's an `ios/` folder. That's the native Xcode project that wraps your code into a real iPhone app.
+
+So you're not learning two apps. You're learning one app, plus a thin iOS layer.
+
+## What beginners need to know
+
+**You need a Mac.** Building iOS apps requires macOS and Xcode. If you don't have a Mac, cloud build services can fill the gap.
+
+**Signing matters.** Apple requires every app to be signed with a certificate tied to your developer account. For most beginners, Xcode can handle this automatically if you let it.
+
+**The Simulator is your friend.** You can test most features in the iOS Simulator without owning an iPhone.
+
+[Get Zemenay source code here](https://zemenaytech.com/products).
+
+![Black computer keyboard](https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Your first iOS build
+
+1. Install Xcode and the Flutter or React Native tools
+2. Install the dependencies. For React Native, also run `pod install` inside the `ios` folder.
+3. Open the iOS project in Xcode
+4. Pick a simulator and press Run
+5. Click around and make sure everything works
+
+## Making it yours
+
+- Change the display name and bundle identifier in Xcode
+- Replace the app icon in the asset catalogue
+- Update the launch screen
+- Change colours and content in the shared Dart or JavaScript code
+
+## Beginner mistakes to avoid
+
+- **Editing generated files.** Some files get overwritten on every build. Your changes will quietly vanish.
+- **Forgetting the bundle identifier.** It has to be unique to you.
+- **Skipping permission descriptions.** If your app asks for the camera or location, Apple requires a short explanation of why. Missing ones are a common reason for rejection.
+
+![Man in black crew neck t-shirt using a MacBook](https://images.unsplash.com/photo-1603575448878-868a20723f5d?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Start from something that works
+
+Learning iOS is a lot easier when you start from an app that already runs. Our iOS app source code gives beginners a safe, affordable place to learn.
+
+[Start your iOS journey with Zemenay](https://zemenaytech.com/products).

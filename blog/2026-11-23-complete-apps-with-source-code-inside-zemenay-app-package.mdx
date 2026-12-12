@@ -1,0 +1,61 @@
+---
+slug: complete-apps-with-source-code-inside-zemenay-app-package
+title: "Complete Apps With Source Code: Inside a Zemenay App Package"
+authors: [Brook]
+tags: [zemenay, complete-apps-with-source-code, project-structure, flutter, react-native]
+description: "What's inside a Zemenay app package? A look at how a complete app with source code is organised and how to find your way around it."
+---
+
+So you've bought a complete app with source code from Zemenay. You open the folder and there are dozens of files and folders staring back at you. Where on earth do you start?
+
+Don't worry. Every Flutter and React Native project follows a logic, and once you know the landmarks, it gets much less intimidating. Here's a quick tour.
+
+{/* truncate */}
+
+![Turned-on grey laptop computer](https://images.unsplash.com/photo-1555066931-bf19f8fd1085?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Inside a Flutter project
+
+A Flutter app usually has:
+
+- **`lib/`**, where most of the Dart code lives: screens, widgets, models and services
+- **`pubspec.yaml`**, which lists the packages the app depends on, plus fonts and assets
+- **`assets/`**, for images, icons and fonts
+- **`android/` and `ios/`**, for platform-specific settings like the app name, icons and permissions
+
+## Inside a React Native project
+
+A React Native app usually has:
+
+- **`src/` or `app/`**, containing the JavaScript or TypeScript screens and components
+- **`package.json`**, listing dependencies and scripts
+- **`assets/`**, for images and fonts
+- **`android/` and `ios/`**, for the native project settings
+
+Each Zemenay app's exact layout might differ a little, but these landmarks will get you oriented. [Browse Zemenay apps here](https://zemenaytech.com/products).
+
+![MacBook Pro with images of computer language codes](https://images.unsplash.com/photo-1489875347897-49f64b51c1f8?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## Your first hour with the app
+
+1. **Install the dependencies.** That's `flutter pub get` for Flutter, or `npm install` for React Native.
+2. **Run the app** on an emulator or a real device.
+3. **Find the entry point.** It's `main.dart` in Flutter, and usually `App.js` or `index.js` in React Native.
+4. **Follow the navigation** to see how the screens connect.
+5. **Find the theme,** where the colours and fonts are defined. You'll be back here a lot.
+
+## Where to make common changes
+
+- **App name:** in the Android and iOS project settings
+- **Colours and fonts:** in the theme or style files
+- **Images and logos:** in the assets folder
+- **Text:** in the screen files, or a strings or localization file if the app uses one
+- **Features:** in the screen and service files
+
+![Computer screen displaying HTML code for a web development project](https://images.unsplash.com/photo-1607706189992-eae578626c86?ixid=NHwxMjA3fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1200&h=675&q=80)
+
+## One hour is all it takes
+
+A complete app can look complicated at first glance. Give it an hour of poking around, though, and you'll know your way around well enough to start making it your own.
+
+[Get a complete Zemenay app](https://zemenaytech.com/products).
