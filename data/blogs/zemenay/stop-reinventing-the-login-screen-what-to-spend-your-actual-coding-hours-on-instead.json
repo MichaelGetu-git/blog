@@ -428,6 +428,17 @@
         ]
       },
       {
+        "type": "blogImage",
+        "attrs": {
+          "src": "https://media.istockphoto.com/id/1316264191/photo/pensive-man-working-on-laptop-in-office.jpg?s=612x612&w=0&k=20&c=dEU-KCRLPYo3a51Vw6RS8o37155TQw16CV1oIPnhxf8=",
+          "sourceType": "external",
+          "alt": "Pensive man working on laptop in office Side view of serious thoughtful adult bearded male in stylish wear sitting at table with modern laptop and analyzing business information while working in office in late evening man thinking laptop stock pictures, royalty-free photos & images",
+          "caption": "",
+          "width": "100%",
+          "alignment": "center"
+        }
+      },
+      {
         "type": "paragraph",
         "attrs": {
           "textAlign": null
@@ -584,7 +595,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:20:02.535Z",
+  "updatedAt": "2026-12-24T15:21:02.530Z",
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
