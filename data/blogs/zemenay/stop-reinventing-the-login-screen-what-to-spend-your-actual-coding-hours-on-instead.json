@@ -1,6 +1,6 @@
 {
   "repoId": "zemenay",
-  "status": "draft",
+  "status": "published",
   "content": {
     "type": "doc",
     "content": [
@@ -582,7 +582,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:21:43.280Z",
+  "updatedAt": "2026-12-24T15:21:46.242Z",
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
@@ -593,6 +593,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3
-  }
+    "readTimeMinutes": 3,
+    "publishedAt": "2026-12-24T15:21:46.242Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "3189d2b4d765967d2bb25f96d13469f605cdd060",
+      "publishedAt": "2026-12-24T15:21:46.242Z"
+    }
+  },
+  "lastPublishedSha": "3189d2b4d765967d2bb25f96d13469f605cdd060",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
 }
