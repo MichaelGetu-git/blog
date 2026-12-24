@@ -12,7 +12,7 @@
         "content": [
           {
             "type": "text",
-            "text": "It's really exciting to get going on the development of a new phone application. Naming your app, sketching the main screen on a notepad, selecting some colours to use and then finally launching your app for the first time in the simulator - all these steps make you feel like you've achieved something right away. This initial 10% is what makes application development so enjoyable for programmers."
+            "text": "It's really exciting to get going on the development of a new phone application. Naming your app, sketching the main screen on a notepad, selecting some colors to use and then finally launching your app for the first time in the simulator - all these steps make you feel like you've achieved something right away. This initial 10% is what makes application development so enjoyable for programmers."
           },
           {
             "type": "hardBreak"
@@ -129,9 +129,6 @@
             "type": "hardBreak"
           },
           {
-            "type": "hardBreak"
-          },
-          {
             "type": "text",
             "text": "Screens/elements are well categorised meaning that locating, viewing and editing elements/screens is a breeze."
           },
@@ -155,7 +152,15 @@
           {
             "type": "text",
             "text": "The distinction of user interface (views) from underlying data logic is well defined - this should make connecting to your API relatively easy."
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
           {
             "type": "hardBreak"
           },
@@ -220,7 +225,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:27:35.634Z",
+  "updatedAt": "2026-12-24T15:27:55.635Z",
   "meta": {
     "title": "The First 10% Is Fun, The Last 90% Is Plumbing",
     "slug": "the-first-10percent-is-fun-the-last-90percent-is-plumbing",
