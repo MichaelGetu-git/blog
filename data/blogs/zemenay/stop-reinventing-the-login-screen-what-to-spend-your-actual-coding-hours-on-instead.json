@@ -458,19 +458,6 @@
             ]
           },
           {
-            "type": "hardBreak",
-            "marks": [
-              {
-                "type": "textStyle",
-                "attrs": {
-                  "fontSize": "11.5pt",
-                  "fontFamily": "\"Inter Fallback\",serif",
-                  "color": "#111827"
-                }
-              }
-            ]
-          },
-          {
             "type": "text",
             "marks": [
               {
@@ -595,7 +582,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:21:02.530Z",
+  "updatedAt": "2026-12-24T15:21:22.530Z",
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
