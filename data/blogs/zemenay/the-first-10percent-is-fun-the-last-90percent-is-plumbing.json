@@ -1,0 +1,25 @@
+{
+  "repoId": "zemenay",
+  "status": "draft",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-24T15:27:13.225Z",
+  "meta": {
+    "title": "The First 10% Is Fun, The Last 90% Is Plumbing",
+    "slug": "the-first-10percent-is-fun-the-last-90percent-is-plumbing",
+    "summary": "Avoid the tangled folder structures and navigation headaches that stall side projects. Start past the setup phase with clean, pre-built React Native and Flutter foundations from Zemenay Tech.",
+    "tags": [
+      "mobile architecture",
+      "freelance dev"
+    ],
+    "author": "Amir Abdulnasser",
+    "date": "2026-12-24",
+    "readTimeMinutes": 5
+  }
+}
