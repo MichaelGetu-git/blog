@@ -424,7 +424,15 @@
               }
             ],
             "text": "• Talking to your users to find out what they think, and improving accordingly "
-          },
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
           {
             "type": "hardBreak",
             "marks": [
@@ -576,7 +584,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:18:42.532Z",
+  "updatedAt": "2026-12-24T15:20:02.535Z",
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
