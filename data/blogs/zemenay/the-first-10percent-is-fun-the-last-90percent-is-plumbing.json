@@ -5,153 +5,171 @@
     "type": "doc",
     "content": [
       {
-        "type": "paragraph",
+        "type": "callout",
         "attrs": {
-          "textAlign": null
+          "type": "info",
+          "title": ""
         },
         "content": [
           {
-            "type": "text",
-            "text": "It's really exciting to get going on the development of a new phone application. Naming your app, sketching the main screen on a notepad, selecting some colors to use and then finally launching your app for the first time in the simulator - all these steps make you feel like you've achieved something right away. This initial 10% is what makes application development so enjoyable for programmers."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Then reality sets in. You suddenly need organized folder structures, nested navigation stacks, predictable state management, responsive spacing for both tiny phones and large tablets, dark/light styling consistency, and edge-case UI handling."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "The first 10% is exciting. The other 90% is plumbing."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "marks": [
+            "type": "callout",
+            "attrs": {
+              "type": "info",
+              "title": ""
+            },
+            "content": [
               {
-                "type": "bold"
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "It's really exciting to get going on the development of a new phone application. Naming your app, sketching the main screen on a notepad, selecting some colors to use and then finally launching your app for the first time in the simulator - all these steps make you feel like you've achieved something right away. This initial 10% is what makes application development so enjoyable for programmers."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Then reality sets in. You suddenly need organized folder structures, nested navigation stacks, predictable state management, responsive spacing for both tiny phones and large tablets, dark/light styling consistency, and edge-case UI handling."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "The first 10% is exciting. The other 90% is plumbing."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ],
+                    "text": "The Hidden Drag of App Plumbing"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Most solo developers and indie hackers often don't realize just how much brain power is required to maintain a well structured mobile app code base once it begins to scale. At three screens, anything works. At fifteen screens, if you did not plan your directories, reusable components, and navigation hierarchy early, every tiny change starts breaking something else. Before you know it, by the second week of development, you'll have a mess of spaghetti code on your hands."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Worse yet, it's often the case that retrofitting bad design is more time-consuming than doing the design right in the first place. It's this very pitfall that can hold up hobbyist coding efforts, put product roll-outs on the back burner and leave skilled programmers exhausted from attempting to bring a neat concept to life."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ],
+                    "text": "What Good Plumbing Looks Like From Day One"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Starting from a clean, pre-built foundation takes the heaviest plumbing completely off your plate:"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Screens/elements are well categorised meaning that locating, viewing and editing elements/screens is a breeze."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Navigation (for iOS & Android) comes pre-configured, and page transitions are handled cleanly."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Pre-built, reusable interface elements with built-in support for things like padding, fonts and adapting to different screen sizes."
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "The distinction of user interface (views) from underlying data logic is well defined - this should make connecting to your API relatively easy."
+                  }
+                ]
               }
-            ],
-            "text": "The Hidden Drag of App Plumbing"
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Most solo developers and indie hackers often don't realize just how much brain power is required to maintain a well structured mobile app code base once it begins to scale. At three screens, anything works. At fifteen screens, if you did not plan your directories, reusable components, and navigation hierarchy early, every tiny change starts breaking something else. Before you know it, by the second week of development, you'll have a mess of spaghetti code on your hands."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Worse yet, it's often the case that retrofitting bad design is more time-consuming than doing the design right in the first place. It's this very pitfall that can hold up hobbyist coding efforts, put product roll-outs on the back burner and leave skilled programmers exhausted from attempting to bring a neat concept to life."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "marks": [
-              {
-                "type": "bold"
-              }
-            ],
-            "text": "What Good Plumbing Looks Like From Day One"
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": " "
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Starting from a clean, pre-built foundation takes the heaviest plumbing completely off your plate:"
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Screens/elements are well categorised meaning that locating, viewing and editing elements/screens is a breeze."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Navigation (for iOS & Android) comes pre-configured, and page transitions are handled cleanly."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "Pre-built, reusable interface elements with built-in support for things like padding, fonts and adapting to different screen sizes."
-          },
-          {
-            "type": "hardBreak"
-          },
-          {
-            "type": "text",
-            "text": "The distinction of user interface (views) from underlying data logic is well defined - this should make connecting to your API relatively easy."
+            ]
           }
         ]
       },
@@ -225,7 +243,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:34:35.626Z",
+  "updatedAt": "2026-12-24T15:34:55.638Z",
   "meta": {
     "title": "The First 10% Is Fun, The Last 90% Is Plumbing",
     "slug": "the-first-10percent-is-fun-the-last-90percent-is-plumbing",
