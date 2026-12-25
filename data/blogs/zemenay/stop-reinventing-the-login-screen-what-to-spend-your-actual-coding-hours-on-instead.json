@@ -610,18 +610,9 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T10:42:58.465Z",
-  "lastPublishedSha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
-  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-  "publications": {
-    "zemenay": {
-      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-      "sha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
-      "publishedAt": "2026-12-25T10:38:31.490Z"
-    }
-  },
+  "updatedAt": "2026-12-25T10:43:14.398Z",
   "meta": {
-    "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
+    "title": "Stop Reinventing the Login Screen What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
     "summary": "Stop losing weekend momentum to repetitive authentication boilerplate. Skip straight to building your app's core features with Zemenay Tech's 27 production-ready React Native and Flutter apps under $20.",
     "tags": [
@@ -630,6 +621,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3
-  }
+    "readTimeMinutes": 3,
+    "publishedAt": "2026-12-25T10:43:14.398Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "dfb4ff86ed3a6ac188b2860cafd8212799c3b32e",
+      "publishedAt": "2026-12-25T10:43:14.398Z"
+    }
+  },
+  "lastPublishedSha": "dfb4ff86ed3a6ac188b2860cafd8212799c3b32e",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
 }
