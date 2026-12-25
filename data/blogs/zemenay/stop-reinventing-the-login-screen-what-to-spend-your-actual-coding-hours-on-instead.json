@@ -582,16 +582,7 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T09:28:37.947Z",
-  "lastPublishedSha": "45764effd58392a428153666f6272e129be2380f",
-  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-  "publications": {
-    "zemenay": {
-      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-      "sha": "45764effd58392a428153666f6272e129be2380f",
-      "publishedAt": "2026-12-24T15:35:27.816Z"
-    }
-  },
+  "updatedAt": "2026-12-25T09:28:39.882Z",
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
@@ -602,6 +593,16 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3
-  }
+    "readTimeMinutes": 3,
+    "publishedAt": "2026-12-25T09:28:39.882Z"
+  },
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
+      "publishedAt": "2026-12-25T09:28:39.882Z"
+    }
+  },
+  "lastPublishedSha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
 }
