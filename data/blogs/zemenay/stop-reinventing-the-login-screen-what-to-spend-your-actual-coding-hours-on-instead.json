@@ -509,7 +509,7 @@
                 }
               }
             ],
-            "text": "There are 27 apps available via Zemenay Tech which you can use as a starting point for almost any type of app you want to develop. All are complete, well-architected examples of good mobile app structure, and cost less than $20 each. So rather than wasting several days creating a log-in screen, you can pick an appropriate starting point, hook up your own back-end, change logos and colours, and devote all your efforts to developing the rest of your app. "
+            "text": "There are 112 apps available via Zemenay Tech which you can use as a starting point for almost any type of app you want to develop. All are complete, well-architected examples of good mobile app structure, and cost less than $20 each. So rather than wasting several days creating a log-in screen, you can pick an appropriate starting point, hook up your own back-end, change logos and colours, and devote all your efforts to developing the rest of your app. "
           },
           {
             "type": "hardBreak",
@@ -582,7 +582,16 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T09:28:39.882Z",
+  "updatedAt": "2026-12-25T09:28:57.943Z",
+  "lastPublishedSha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
+      "publishedAt": "2026-12-25T09:28:39.882Z"
+    }
+  },
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
@@ -593,16 +602,6 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3,
-    "publishedAt": "2026-12-25T09:28:39.882Z"
-  },
-  "publications": {
-    "zemenay": {
-      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-      "sha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
-      "publishedAt": "2026-12-25T09:28:39.882Z"
-    }
-  },
-  "lastPublishedSha": "cfb0a9c363b5e1f47a89d185fe755abf62afab0e",
-  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
+    "readTimeMinutes": 3
+  }
 }
