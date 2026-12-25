@@ -22,7 +22,35 @@
                 }
               }
             ],
-            "text": "All mobile developers have experienced this. Some brilliant idea strikes, you create an empty repo, make yourself a strong coffee and decide to knock out as much of an app as possible over the next few days. Within 2 hours you're writing a regex to validate emails, implementing password resets, deciding where to store access tokens, making sure the keyboard doesn't obscure important elements, adding appropriate padding around all buttons... all for a simple log-in screen which, you're fairly sure, you've implemented at least 10 other times. "
+            "text": "All mobile developers have experienced this. Some brilliant idea strikes, you create an empty repo, make yourself a strong coffee and decide to knock out as much of an app as possible over the next few days. Within 2 hours you're writing a regex to validate emails, implementing password resets, deciding where to store"
+          }
+        ]
+      },
+      {
+        "type": "truncateBreak"
+      },
+      {
+        "type": "truncateBreak"
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "fontSize": "11.5pt",
+                  "fontFamily": "\"Inter Fallback\", serif",
+                  "color": "black"
+                }
+              }
+            ],
+            "text": " access tokens, making sure the keyboard doesn't obscure important elements, adding appropriate padding around all buttons... all for a simple log-in screen which, you're fairly sure, you've implemented at least 10 other times. "
           },
           {
             "type": "hardBreak",
@@ -582,7 +610,16 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T10:38:31.490Z",
+  "updatedAt": "2026-12-25T10:42:58.465Z",
+  "lastPublishedSha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
+      "publishedAt": "2026-12-25T10:38:31.490Z"
+    }
+  },
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
@@ -593,16 +630,6 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3,
-    "publishedAt": "2026-12-25T10:38:31.490Z"
-  },
-  "publications": {
-    "zemenay": {
-      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-      "sha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
-      "publishedAt": "2026-12-25T10:38:31.490Z"
-    }
-  },
-  "lastPublishedSha": "4a3914e26d0babfe91ff0a784f58a0cfdb259545",
-  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
+    "readTimeMinutes": 3
+  }
 }
