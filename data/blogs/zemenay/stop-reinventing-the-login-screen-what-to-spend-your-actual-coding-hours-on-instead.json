@@ -549,7 +549,7 @@
                 }
               }
             ],
-            "text": "See all 27 apps here: "
+            "text": "See all 112 apps here: "
           },
           {
             "type": "text",
@@ -582,7 +582,16 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24T15:35:27.816Z",
+  "updatedAt": "2026-12-25T09:28:37.947Z",
+  "lastPublishedSha": "45764effd58392a428153666f6272e129be2380f",
+  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+  "publications": {
+    "zemenay": {
+      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
+      "sha": "45764effd58392a428153666f6272e129be2380f",
+      "publishedAt": "2026-12-24T15:35:27.816Z"
+    }
+  },
   "meta": {
     "title": "Stop Reinventing the Login Screen: What to Spend Your Actual Coding Hours On Instead",
     "slug": "stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead",
@@ -593,16 +602,6 @@
     ],
     "author": "Amir Abdulnasser",
     "date": "2026-12-24",
-    "readTimeMinutes": 3,
-    "publishedAt": "2026-12-24T15:35:27.816Z"
-  },
-  "publications": {
-    "zemenay": {
-      "path": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx",
-      "sha": "45764effd58392a428153666f6272e129be2380f",
-      "publishedAt": "2026-12-24T15:35:27.816Z"
-    }
-  },
-  "lastPublishedSha": "45764effd58392a428153666f6272e129be2380f",
-  "publishedPath": "blog/Dec 2026/2026-12-24-stop-reinventing-the-login-screen-what-to-spend-your-actual-coding-hours-on-instead-2026.mdx"
+    "readTimeMinutes": 3
+  }
 }
