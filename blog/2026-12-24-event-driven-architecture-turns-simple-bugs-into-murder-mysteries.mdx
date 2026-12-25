@@ -1,0 +1,28 @@
+---
+slug: event-driven-architecture-turns-simple-bugs-into-murder-mysteries
+title: "Event-Driven Architecture Turns Simple Bugs Into Murder Mysteries"
+authors: [Amir Abdulnasser]
+tags: [event-driven-architecture, backend-engineering, microservices, system-design, software-architecture]
+image: ./img/event-driven-architecture-turns-simple-bugs-into-murder-mysteries.png
+description: "When a basic checkout process spans four message queues and two dead-letter topics, debugging becomes detective work. Learn when synchronous HTTP calls are the smarter choice."
+---
+
+If your basic checkout process involves 4 different message queues, 2 dead-letter topics, plus a stray "orphan" worker, you may well find yourself more "detective" than "engineer".
+
+Event-driven designs are very popular with many Distributed Engineering Teams, and seen as a great way to achieve horizontal scaling. It is all too easy, particularly with Offshore Software Development, to over-engineer and replace most simple HTTP calls with some form of message queue. So now a failed API call may simply be sitting somewhere in a message queue, with no obvious error message or stack trace, and you need to query several different systems' logs to try and track down what went wrong.
+
+{/* truncate */}
+
+Most of the time, it will be quicker, easier to write unit tests against, and much easier to debug if you simply make a synchronous HTTP call (with appropriate retry logic) between services.
+
+It's important to continue to write good asynchronous code where appropriate, but don't go over the top. There is nothing more frustrating for a Remote Worker, or manager trying to manage them, than having to set up a "war room" at odd hours around the world, just to follow a correlation ID around various microservices.
+
+So, use message queues and events liberally for things such as sending notifications, producing reports, calling out to external parties' webhooks, and so on. But in general, keep the number of hops between your services as low as possible. This will reduce the time to onboard new Remote Developers, help with retention of good Remote Talent, and make life easier with many types of international regulation and compliance around auditing.
+
+## Simple is Better
+
+As with most things in the Future of Work, the answer tends to be the simple solution. Only introduce message queues and other mechanisms if you have volume to justify the added complexity.
+
+We are an International Tech Company based in Ethiopia and specialise in providing excellent quality IT Staff Augmentation, and sourcing outstanding Global Remote Talent. We can help you find pragmatic back-end developers to integrate seamlessly into your existing Cross-Cultural Teams.
+
+Get in touch with us for a free consultation.b
